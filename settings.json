@@ -1,0 +1,12 @@
+{
+  "channel_username": "@ffgamingghor",
+  "bot_admin_ids": "",
+  "video_file": "media/welcome.mp4",
+  "video_like": "media/like.mp4",
+  "video_spam": "media/spam.mp4",
+  "video_visit": "media/visit.mp4",
+  "video_api_error": "media/api_error.mp4",
+  "manual_like_api": "http://127.0.0.1:5000/like?uid={uid}&server_name={region}",
+  "visit_api": "http://127.0.0.1:5000/{region}/{uid}",
+  "spam_api": "https://nhd-friend-api-v1.vercel.app/send_requests?uid={uid}&region={region}"
+}
